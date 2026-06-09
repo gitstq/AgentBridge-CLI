@@ -1,0 +1,10 @@
+# AgentBridge-CLI Dependencies
+# Core: Zero external dependencies (uses Python standard library only)
+# Optional: Install these for enhanced functionality
+
+# No required external dependencies - pure Python standard library!
+# The tool works out of the box with Python 3.9+
+
+# Optional dependencies for enhanced features:
+# rich>=13.0          # Enhanced terminal UI (future)
+# httpx>=0.25         # Alternative HTTP client (future)

@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "agentbridge-cli"
+version = "1.0.0"
+description = "🦞 Lightweight AI Agent Internet Capability Bridge Engine | 轻量级AI Agent互联网能力桥接引擎"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "AgentBridge Team"},
+]
+keywords = ["ai-agent", "web-scraping", "cli", "internet-access", "bridge", "agent-tools"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+agentbridge = "agentbridge.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/gitstq/AgentBridge-CLI"
+Repository = "https://github.com/gitstq/AgentBridge-CLI"
+Issues = "https://github.com/gitstq/AgentBridge-CLI/issues"
+
+[tool.setuptools.packages.find]
+include = ["agentbridge*"]
